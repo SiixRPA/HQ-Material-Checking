@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QmgHSlt6IU-vW1q3GHCtPg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="26, 219, 35, 19" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap colName='ZZBRACO' id='usr/cntlCONTAINER/shellcont/shell' /&gt;" Guid="ccaedbbd-0312-43b5-bd18-6808d13c173d" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='List Material' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="9158d384b2449b93591065681f8bd3c1.jpg" xmlns="">0OVMrmUi1q0WYsn1WRouU5g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

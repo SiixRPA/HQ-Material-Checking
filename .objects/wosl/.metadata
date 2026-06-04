@@ -1,0 +1,12 @@
+﻿{
+  "Name": "SAP Logon 750",
+  "Type": "App",
+  "Id": "woslJEO6gEycA-oakbzLSg",
+  "Reference": "tfJFnFtMMUGcN7XRvwSbFA/woslJEO6gEycA-oakbzLSg",
+  "Created": "2026-06-02T02:28:36.3922858Z",
+  "Updated": "2026-06-02T02:28:36.3922858Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

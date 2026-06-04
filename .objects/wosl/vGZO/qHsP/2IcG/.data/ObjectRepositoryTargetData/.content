@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Mf76opAWFkmp-6Y3c3OQEw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="585, 355, 20, 20" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='tbar[0]/btn[24]' /&gt;" Guid="cf17093d-5da5-4158-86c7-94072ad2b092" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' sapTransaction='ZSUMM034' sapWindowName='wnd[1]' title='Multiple Selection for IUG Code' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="8094d1a3ad630a2d88e2d04999c6c614.jpg" xmlns="">0p7WFpIIPEU-NcMi9ogbvsA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

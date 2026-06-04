@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Greater Than or Equal To",
+  "Type": "Element",
+  "Id": "_JmGU3WUOUuna2Psjt1wxQ",
+  "Reference": "tfJFnFtMMUGcN7XRvwSbFA/_JmGU3WUOUuna2Psjt1wxQ",
+  "ParentRef": "tfJFnFtMMUGcN7XRvwSbFA/qHsPa2NLg0qoRk2lmmmTtA",
+  "Created": "2026-06-02T08:36:46.4474627Z",
+  "Updated": "2026-06-02T08:36:46.4474627Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

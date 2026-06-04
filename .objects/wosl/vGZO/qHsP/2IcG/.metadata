@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button Upload from Clip…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "2IcGOuyWhk2Kzw74kO3Ctw",
+  "Reference": "tfJFnFtMMUGcN7XRvwSbFA/2IcGOuyWhk2Kzw74kO3Ctw",
+  "ParentRef": "tfJFnFtMMUGcN7XRvwSbFA/qHsPa2NLg0qoRk2lmmmTtA",
+  "Created": "2026-06-02T07:53:18.4190525Z",
+  "Updated": "2026-06-02T07:53:18.4190525Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

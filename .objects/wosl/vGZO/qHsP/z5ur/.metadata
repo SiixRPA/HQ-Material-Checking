@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button Delete Entire Se…",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "z5urzRDp2UGNW-0wF8hZew",
+  "Reference": "tfJFnFtMMUGcN7XRvwSbFA/z5urzRDp2UGNW-0wF8hZew",
+  "ParentRef": "tfJFnFtMMUGcN7XRvwSbFA/qHsPa2NLg0qoRk2lmmmTtA",
+  "Created": "2026-06-03T00:43:29.7433386Z",
+  "Updated": "2026-06-03T00:43:29.7433386Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

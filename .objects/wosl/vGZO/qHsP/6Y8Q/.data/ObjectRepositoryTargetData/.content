@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="exDK41TgCUe8ATQWFTv7hg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="585, 355, 20, 20" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap id='tbar[0]/btn[24]' /&gt;" Guid="ea6a9ce3-ef3f-45c0-b87e-99750e34ea50" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' sapTransaction='ZA3MM029' sapWindowName='wnd[1]' title='Multiple Selection for Material Number' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="11f3d4f8483c8be8073a08e6dcc94060.jpg" xmlns="">09i_J35O_6kaGFeyiunwcgQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

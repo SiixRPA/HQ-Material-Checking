@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="jzyT1XKja0yx-6E1Vc4Cew" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="954, 173, 750, 630" FilePath="C:\\Program Files (x86)\\SAP\\FrontEnd\\SAPgui\\saplogon.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAFiUAABYlAUlSJPAAAAINSURBVGhD7ZhLLwNRGIYrlhYShB9gIWJnRV0yeonLpgsr/0CjbrVA9RIi3dRdUHVZkJZWhaShxMqiW1t/wB+wIkg+3xmZph2TOUVnTo6cJs+2eZ+v77xtagGACp4RAqwRAqwRAqwRAqwRAqz5HwI2f3oIOeYNeyDtVgQiCHDEO5JBgWZeBTKOwHlTYYV4EsiRy5PcvAmQ2lw4gulGJTxvAneO4FdtigTul6ur+v1Hmz1zZ8ACjaBqyOXvsDYt6vCywFOi5ji5M/AcXp+C8JrXFEIr0zAY2kWBlFZgNVib75dXsMBtHZhNJmYH18waSLMnWoELyak7r8ZUgderBrjc6gKnZxE6Jw9Q4FQrNCG/81qhCzFN4C1bD6kNCfpGAtAxHgNp5kTvGcjvPA3TBLLRNnC6Q2AdjWL4hF74op2nYbjAC9aGXN42vICX39O7vObO0zBcgITv92BtxnYLwmsKaO48DcMESOdvou1gc5PLk84rtfkWXnfnaVg+srXxh3jr4/WeBFex7rIRXXJBrwfDT+zTHljdnadhwVclXmjVih+x1bNdPvBh7fQeyluvUxvqztOQfwtJvlRE8iXlXS4b+H7km1anNiXtPA1WP+ZK3nkaLAR+tPM0zBT41c7TMFPgVztPwwyBP+08DUXAuL9VAul5Iy6vIAvwjBBgjRBgjRBgjRBgjRBgDecCUPEJD67yvrTXS3IAAAAASUVORK5CYII=" Selector="&lt;wnd app='saplogon.exe' cls='#32770' title='SAP Logon 750' /&gt;">
+      <TargetApp.Arguments>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.Arguments>
+      <TargetApp.WorkingDirectory>
+        <p:InArgument x:TypeArguments="x:String" />
+      </TargetApp.WorkingDirectory>
+      <imageRef attrName="InformativeScreenshot" originalValue="6da3572622bd50d6bae00c213aacea70.png" xmlns="">6da3572622bd50d6bae00c213aacea70.png</imageRef>
+    </TargetApp>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

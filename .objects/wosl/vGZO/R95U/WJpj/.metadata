@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Mouse Scroll 'UserArea usr'",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "WJpjq-cjH0qYQwx4_28zNQ",
+  "Reference": "tfJFnFtMMUGcN7XRvwSbFA/WJpjq-cjH0qYQwx4_28zNQ",
+  "ParentRef": "tfJFnFtMMUGcN7XRvwSbFA/R95UU17bykmD7Ukw81kEsA",
+  "Created": "2026-06-03T02:08:50.6750563Z",
+  "Updated": "2026-06-03T02:08:50.6750563Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

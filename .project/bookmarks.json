@@ -1,0 +1,15 @@
+{
+  "Value": {
+    "Main.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "0150fe33-4c8e-43b4-a966-d39b6ff1f95e",
+        "ActivityIdRef": "Logon_1",
+        "ActivityId": "1.1408",
+        "ActivityName": "SAP Logon",
+        "IsTransient": false
+      }
+    ]
+  }
+}

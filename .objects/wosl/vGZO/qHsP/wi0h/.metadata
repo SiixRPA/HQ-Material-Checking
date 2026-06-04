@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Button Copy (F8)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "wi0h2VjWxkWUPD7rL1zIbA",
+  "Reference": "tfJFnFtMMUGcN7XRvwSbFA/wi0h2VjWxkWUPD7rL1zIbA",
+  "ParentRef": "tfJFnFtMMUGcN7XRvwSbFA/qHsPa2NLg0qoRk2lmmmTtA",
+  "Created": "2026-06-02T07:53:29.8951727Z",
+  "Updated": "2026-06-02T07:53:29.8951727Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

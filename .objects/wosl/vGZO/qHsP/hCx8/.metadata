@@ -1,0 +1,14 @@
+﻿{
+  "Name": "CTextField Layout",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "hCx8y9aPxUKRRzVAHZVadw",
+  "Reference": "tfJFnFtMMUGcN7XRvwSbFA/hCx8y9aPxUKRRzVAHZVadw",
+  "ParentRef": "tfJFnFtMMUGcN7XRvwSbFA/qHsPa2NLg0qoRk2lmmmTtA",
+  "Created": "2026-06-02T08:40:48.0346218Z",
+  "Updated": "2026-06-02T08:40:48.0346218Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.3.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

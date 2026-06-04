@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Wp3w6hVtLE25fwCMgMbbGw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="36, 76, 288, 19" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap colName='TEXT' id='usr/cntlOPTION_CONTAINER/shellcont/shell' tableRow='0' /&gt;" Guid="8ff3597c-70a8-4178-8771-11fb06508c65" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='#32770' sapTransaction='ZSUMM034' sapWindowName='wnd[1]' title='Define Selection Options' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="778f5e4aac6935db781b7edd749b36f7.jpg" xmlns="">0T6NAgP_UFUS6GMjaCP91qg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

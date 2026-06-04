@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7NahbMbam0KUvdDkHQ5GAA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="26, 219, 108, 19" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap colName='ZZBRACO' id='usr/cntlCONTAINER/shellcont/shell' /&gt;" Guid="6aa1f0cd-c319-4ff3-a1d8-d624824d534f" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Material Master General Data List (MARA)' /&gt;" SearchSteps="Selector" Version="V6">
+      <imageRef attrName="InformativeScreenshot" originalValue="808883a4ab12f96e19ed17542f6e504a.jpg" xmlns="">0ZE-ya9pHTEWp7xxU2n_1tg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
